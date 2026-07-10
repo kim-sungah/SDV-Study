@@ -1,7 +1,7 @@
 # SDV-Study
 ADAS Feature Implementation, Summary of SDV-Related Concepts
 
-## cam_based_TTC
+## TTC_AEB
 
 카메라 기반 전방충돌경고(FCW) / 자동비상제동(AEB) 시스템을 위한 **TTC(Time-To-Collision, 충돌예상시간)** 계산 로직을 C언어로 구현한 예제 모음입니다. 선형(등속) 모델과 등가속 모델 두 가지 방식으로 TTC를 계산하고, 이를 이용해 AEB 개입 단계를 판단하는 시뮬레이션을 포함합니다.
 
