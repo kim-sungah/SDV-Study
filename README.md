@@ -9,9 +9,9 @@ ADAS Feature Implementation, Summary of SDV-Related Concepts
 
 | 파일 | 설명 |
 |---|---|
-| [TTC_linear.c](TTC_linear.c) | 등속 가정 기반 선형 TTC 계산 |
-| [TTC_extended.c](TTC_extended.c) | 등가속 가정 기반 확장 TTC(ETTC) 계산 |
-| [AEB_ttc_decision.c](AEB_ttc_decision.c) | 선형/확장 TTC를 자동 분기하여 계산하고, FCW/AEB 개입 단계를 판단하는 종합 시뮬레이션 |
+| [TTC_linear.c](TTC_AEB/TTC_linear.c) | 등속 가정 기반 선형 TTC 계산 |
+| [TTC_extended.c](TTC_AEB/TTC_extended.c) | 등가속 가정 기반 확장 TTC(ETTC) 계산 |
+| [AEB_ttc_decision.c](TTC_AEB/AEB_ttc_decision.c) | 선형/확장 TTC를 자동 분기하여 계산하고, FCW/AEB 개입 단계를 판단하는 종합 시뮬레이션 |
 | [.vscode/tasks.json](.vscode/tasks.json) | VS Code에서 MSVC(`cl.exe`)로 현재 열린 `.c` 파일을 빌드/실행하는 태스크 |
 
 공통적으로 다음 변수를 사용합니다.
